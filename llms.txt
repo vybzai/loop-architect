@@ -1,0 +1,31 @@
+# loop-architect
+
+loop-architect is a Codex skill and prompt architecture for autonomous coding
+agent loops. It turns broad user intent into a prioritized backlog, audits before
+editing, fixes one item per iteration, verifies before shipping, classifies
+real-world proof gaps honestly, and stops with an audit table.
+
+Runtime requirement: use in Codex only, via the Codex CLI or Codex desktop app.
+Recommended model: GPT-5.5 with high reasoning effort or higher; do not use lower
+capability models for real autonomous loops.
+
+Core files:
+- README.md: public article and overview.
+- docs/prompting-guide.md: example prompts.
+- skill/SKILL.md: installable Codex skill.
+- skill/references/design-principles.md: principles, safety model, pitfalls.
+- skill/references/loop-template.md: invariant loop body and Goal / automation /
+  codex exec wrappers.
+- skill/references/variants.md: improvement, migration, and audit-only variants.
+
+Important concepts:
+- external persistent backlog outside the repo;
+- audit-first seeding and human review window;
+- one item per iteration;
+- explicit subagent map/implement/review flow;
+- verify-before-ship gate;
+- subjective-to-blocked valve;
+- evidence ladder from static proof to real-world/customer proof;
+- measurable stop condition and final Stop Audit.
+- same-thread updates can be absorbed mid-loop by re-ranking or appending backlog
+  items without restarting the run.
