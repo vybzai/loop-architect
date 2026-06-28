@@ -32,6 +32,21 @@ Stop only when the immediate P0/P1 work is shipped, blocked-on-proof with an evi
 
 That is usually enough if the repo is obvious from the current thread.
 
+## Recommended Workflow
+
+Use two Codex sessions:
+
+1. **Design session.** In a normal Codex chat, read the repo, README, relevant
+   docs, and this skill. Turn the desired outcome into a complete
+   `$loop-architect` prompt: scope, safety boundaries, verification commands,
+   ship policy, and stop condition.
+2. **Loop session.** Open a separate fresh Codex CLI or desktop session and run
+   the generated prompt with `$loop-architect` in Goal mode.
+
+The first session is for thinking and prompt design. The second session is for
+execution. Keeping them separate gives the loop a clean, self-contained objective
+instead of making it inherit the planning chat.
+
 ## Best Full Prompt Template
 
 ```text

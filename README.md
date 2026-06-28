@@ -181,6 +181,27 @@ Make this product ready for a serious pilot customer.
 Generate the backlog yourself and ship one verified high-impact slice at a time.
 ```
 
+## Recommended Workflow
+
+Use two Codex sessions.
+
+**Session 1: design the loop prompt.**
+
+Use a normal Codex chat to read the repo, README, local docs, and any relevant
+skill files. Ask Codex to compile your intent into a strong `$loop-architect`
+prompt with scope, verification commands, safety rules, ship policy, and a stop
+condition. This is the planning/design pass.
+
+**Session 2: run the loop.**
+
+Open a separate fresh Codex CLI or desktop session. Paste the generated prompt
+there and run it with `$loop-architect` in Goal mode.
+
+That separation matters. The first chat can be messy: research, discussion,
+source reading, and prompt shaping. The second chat should be clean and
+self-contained so the autonomous loop focuses on the backlog, evidence, and stop
+condition instead of inheriting the planning conversation.
+
 ## Stop Audit
 
 A loop is not done until it can produce a table like this:
